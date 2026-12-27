@@ -1,0 +1,6 @@
+{
+  "name": "Doc Scanner",
+  "description": "Mobile-first dark mode document scanner, canvas editor, OCR reader, QR toolkit, and PDF creator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Doc Scanner</string>
+    <string name="cd_open_drawer">Open navigation menu</string>
+    <string name="cd_search">Search documents</string>
+    <string name="cd_view_mode">Switch view mode</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_camera_scan">Open camera scanner</string>
+    <string name="cd_gallery_import">Import from gallery</string>
+    <string name="cd_folder_icon">Folder</string>
+    <string name="cd_doc_thumbnail">Document thumbnail</string>
+    <string name="cd_capture_shutter">Capture document</string>
+    <string name="cd_toggle_flash">Toggle flash</string>
+    <string name="cd_toggle_grid">Toggle grid overlay</string>
+    <string name="cd_confirm">Confirm</string>
+    <string name="cd_cancel">Cancel</string>
+</resources>
